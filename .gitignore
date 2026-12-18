@@ -1,0 +1,67 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Local backups
+*.backup
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+security-backup-*/
+LBS-Private-Backups/
+check-indexes.js
+mongo-diagnostic.cjs
+mongo-tls-test.cjs
+*.dpapi
+*.archive
+*.archive.gz
+replica-keyfile
+
+# Release safety rules
+.env
+.env.*
+!.env.example
+
+node_modules/
+dist/
+coverage/
+
+*.dpapi
+*.archive
+*.archive.gz
+*.pem
+*.key
+*.pfx
+replica-keyfile
+
+LBS-Private-Backups/
+security-backup-*/
+
+# npm is the selected package manager
+bun.lockb
+bun.lock
